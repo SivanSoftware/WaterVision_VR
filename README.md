@@ -61,7 +61,6 @@ The platform was **field-tested at the Beit She'an wastewater treatment plant (W
 WaterVision_VR_Project/
 ├── Assets/
 │   ├── Scripts/            # Main project source code (C#)
-│   ├── Netanel Scripts/    # Recording, transcription (STT), People Analytics, Whiteboard
 │   ├── Scenes/             # Project scenes
 │   ├── Prefabs/            # Avatars, panels, ready-made objects
 │   ├── UI/                 # User interface
@@ -92,7 +91,7 @@ WaterVision_VR_Project/
 ⚠️ **Only the heavy third-party assets are excluded**, because they exceed Git/GitHub's size limits (100MB per file) and are not part of our own code. They are not committed and must be imported separately:
 
 - **Asset Store / SDK packages:** Oculus / Meta XR, Mixamo, Synty Studios, NamuFX (Water Effects), Phoenix3D, Ready Player Me, Starter Assets.
-- **AI models:** Speech-to-Text model files (`.onnx` / `.bin`) — place them back under `Assets/StreamingAssets/Whisper/` and `Assets/Netanel Scripts/STT/`.
+- **AI models:** Speech-to-Text model files (`.onnx` / `.bin`) — place them back under `Assets/StreamingAssets/Whisper/` and `Assets/Scripts/Voice/`.
 - **Archives** (`.zip`) and other large binaries.
 
 > Packages are managed through the Unity Package Manager / Asset Store and are restored when the project is opened.
